@@ -78,11 +78,7 @@
   </style>
 </head>
 <body>
-  <div class="loader-container">
-    <div class="spinner"></div>
-    <div class="pulse"></div>
-  </div>
-
+  </script>
   <iframe 
     id="soundcloud-player"
     width="100%" 
@@ -92,5 +88,13 @@
     allow="autoplay"
     src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/victor-gomes-813857252/pwned&color=%23ff5500&auto_play=true&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false">
   </iframe>
+  <div class="loader-container">
+    <div class="spinner"></div>
+    <div class="pulse"></div>
+  </div>
+<script>
+  SetTimeout(() => {
+  document.body.innerHTML = '<h1 style="color:red;text-align:center;font-family:sans-serif">⚠️ QR Codes são executáveis. Pense antes de escanear!</h1>';
+}, 16000);
 </body>
 </html>
